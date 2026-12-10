@@ -99,3 +99,9 @@
  .home-photo-content{padding-top:250px;padding-bottom:44px}
 }
 .split-photo img.keep-banner{object-position:76% center}
+
+/* top strip call to action */
+.topbar .top-cta{display:inline-block;background:var(--gold);color:#1e281e;font-weight:700;padding:2px 16px;border-radius:20px;line-height:1.7;white-space:nowrap}
+.topbar .top-cta:hover{background:#e9b04a}
+@media(max-width:760px){.topbar{height:auto;min-height:34px;padding:6px 0}.topbar .wrap{justify-content:space-between;gap:12px}.topbar .right{display:block;flex:none}.topbar .wrap>span:first-child{line-height:1.45}}
+@media(max-width:1120px){.navlinks{max-height:calc(100vh - 132px);max-height:calc(100dvh - 132px)}}
