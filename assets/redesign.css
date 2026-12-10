@@ -105,3 +105,15 @@
 .topbar .top-cta:hover{background:#e9b04a}
 @media(max-width:760px){.topbar{height:auto;min-height:34px;padding:6px 0}.topbar .wrap{justify-content:space-between;gap:12px}.topbar .right{display:block;flex:none}.topbar .wrap>span:first-child{line-height:1.45}}
 @media(max-width:1120px){.navlinks{max-height:calc(100vh - 132px);max-height:calc(100dvh - 132px)}}
+
+/* core values */
+.section.white.values{background:var(--deep);color:#fff;padding:88px 0}
+.values .section-head{text-align:left;max-width:none;margin:0 0 56px}
+.values .section-head h2{color:#fff;font-size:clamp(40px,5vw,62px);margin:0 0 12px}
+.values .section-head p{color:#dbe8df;font-size:18px}
+.values .principles{grid-template-columns:1fr 1fr;gap:56px 72px}
+.values .principle{display:grid;grid-template-columns:72px 1fr;column-gap:24px;align-content:start;background:none;border:0;border-radius:0;padding:0}
+.values .principle svg{grid-row:1/span 2;width:72px;height:72px;fill:none;stroke:var(--gold);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.values .principle h3{color:#f0b64a;font-size:28px;line-height:1.2;margin:0 0 10px}
+.values .principle p{color:#dbe8df;font-size:16px;line-height:1.65}
+@media(max-width:760px){.section.white.values{padding:60px 0}.values .section-head{margin-bottom:38px}.values .principles{grid-template-columns:1fr;gap:36px}.values .principle{grid-template-columns:46px 1fr;column-gap:18px}.values .principle svg{width:46px;height:46px}.values .principle h3{font-size:23px}.values .principle p{font-size:15px}}
