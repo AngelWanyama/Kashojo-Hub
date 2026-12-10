@@ -1,0 +1,17 @@
+# Notes and installation files
+*.txt
+!sitemap.txt
+README.md
+
+# Old files the pages no longer use
+/script.js
+/styles.css
+/assets/*.jpg
+/assets/*.png
+/assets/images/*
+!/assets/images/field.jpg
+!/assets/images/hero.jpg
+/assets/photos/*
+!/assets/photos/Community farming and planting.png
+!/assets/photos/Practical agricultural production and farmer training.png
+/assets/web/business-planning.jpg
