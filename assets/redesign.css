@@ -147,3 +147,12 @@
 .stages.waiting li,.stages.waiting li:before,.stages.waiting li:after{transition:none}
 }
 @media(max-width:560px){.stages{grid-template-columns:1fr}.stages li{padding:0 0 18px 32px}.stages li:after{left:8px;right:auto;top:18px;bottom:0;width:2px;height:auto}.stages.waiting li:after{transform:scaleY(0)}.stages li:after{transform-origin:top}}
+
+/* menu: dropdown labels match the other links, with a drawn arrow */
+.dropbtn{text-transform:uppercase;letter-spacing:.035em}
+.dropmenu{text-transform:none}
+.dropbtn:after{content:'';display:inline-block;width:6px;height:6px;margin:0 0 0 8px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg);vertical-align:2px}
+
+/* homepage headline, a little smaller */
+.home-photo-content h1{font-size:clamp(36px,3.5vw,54px)}
+@media(max-width:760px){.home-photo-content h1{font-size:clamp(34px,9vw,44px)}}
