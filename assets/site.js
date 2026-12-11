@@ -56,6 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (el.dataset.animated === 'true') return;
     el.dataset.animated = 'true';
     const target = Number(el.dataset.count || 0);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = format(target, el); return; }
     const duration = 1500;
     const start = performance.now();
     const tick = (now) => {
@@ -74,4 +75,18 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { threshold: 0.35 });
     counters.forEach((counter) => observer.observe(counter));
   } else { counters.forEach(animate); }
+});
+
+// Light up the enterprise stages one after another when they come into view.
+document.addEventListener('DOMContentLoaded', () => {
+  const list = document.querySelector('.stages');
+  if (!list || !('IntersectionObserver' in window)) return;
+  list.classList.add('waiting');
+  const watcher = new IntersectionObserver((entries) => {
+    if (entries.some((entry) => entry.isIntersecting)) {
+      list.classList.remove('waiting');
+      watcher.disconnect();
+    }
+  }, { threshold: 0.9 });
+  watcher.observe(list);
 });
